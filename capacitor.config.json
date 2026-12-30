@@ -1,0 +1,9 @@
+{
+  "appId": "com.ortakbutce.app",
+  "appName": "OrtakBütçe",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#f8fafc"
+  }
+}

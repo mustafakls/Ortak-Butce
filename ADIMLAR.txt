@@ -1,0 +1,21 @@
+OrtakBütçe — Ücretsiz ve Doğrudan APK Derleme Rehberi (GitHub Actions)
+====================================================================
+
+Üçüncü parti APK sitelerinde zaman aşımı (cURL error 28) yaşamadan,
+doğrudan GitHub'ın ücretsiz sunucusunda kendi .apk dosyanızı üretebilirsiniz.
+
+1) Bu .zip dosyasını bilgisayarda bir klasöre çıkartın.
+2) https://github.com adresinde ücretsiz bir hesap açın (varsa giriş yapın).
+3) Sağ üstteki "+" -> "New repository" tıklayın:
+   - Adı: ortak-butce
+   - "Public" veya "Private" seçebilirsiniz.
+   - "Create repository" butonuna basın.
+4) Açılan sayfada "uploading an existing file" linkine tıklayın:
+   - Klasörün içindeki tüm dosya ve alt klasörleri (.github, www, icons, package.json, capacitor.config.json) sürükleyip bırakın.
+   - NOT: Windows/Mac'te ".github" klasörü gizli görünebilir; gizli dosyaları gösterip onu da yüklemeyi unutmayın!
+   - Alttaki "Commit changes" butonuna basın.
+5) Üst menüden "Actions" sekmesine tıklayın:
+   - "Build Android APK" işlemi otomatik başlar (yaklaşık 2-4 dakika sürer).
+   - Yeşil tik ✓ olduğunda içine tıklayın.
+   - Alttaki "Artifacts" bölümünden "OrtakButce-APK" dosyasını indirin.
+   - İnen zip'in içindeki "app-debug.apk" dosyasını telefonunuza ve eşinizin telefonuna WhatsApp'tan atıp doğrudan kurabilirsiniz!
